@@ -1,0 +1,30 @@
+.board-card {
+  background-color: #1e293b; // slate-800
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: 0.2s ease;
+
+  &:hover {
+    border-color: #3b82f6;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+  }
+
+  &__title {
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  &__description {
+    color: #cbd5f5;
+    margin: 8px 0;
+  }
+
+  &__date {
+    font-size: 14px;
+    color: #94a3b8;
+  }
+}
